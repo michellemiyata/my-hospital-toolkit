@@ -334,13 +334,9 @@
           <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
           <span>Booklet</span>
         </button>
-        <button type="button" onclick="switchMainView('findings')" id="nav-btn-findings" class="min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800 text-slate-200 hover:bg-slate-700 border border-slate-600 flex items-center gap-1.5 transition">
-          <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-          <span>Findings</span>
-        </button>
         <button type="button" onclick="downloadPdfFile('My-Hospital-Toolkit-A5-Booklet.pdf')" class="min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-700 hover:bg-emerald-800 text-white flex items-center gap-1.5 transition shadow-sm">
           <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span>PDF</span>
+          <span>Download PDF</span>
         </button>
       </div>
     </div>
@@ -451,7 +447,7 @@
 
         <div class="flex flex-wrap items-center gap-2.5">
           <button onclick="switchMainView('digital')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 font-bold text-xs">
-            ⬅ Back to Patient Toolkit
+            ⬅ Back to Toolkit
           </button>
           <button onclick="switchMainView('booklet-preview')" class="px-3.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 font-bold text-xs">
             📖 Booklet Preview
@@ -550,54 +546,20 @@
   <!-- VIEW 3: MAIN PATIENT-FACING DIGITAL TOOLKIT (MOBILE-FIRST APP SHELL)  -->
   <!-- ===================================================================== -->
   <div id="mode-digital" class="no-print sm:bg-slate-200/70 sm:py-5 transition-colors">
-    <div id="digital-app-container" class="max-w-md mx-auto min-h-screen bg-slate-50 pb-24 sm:rounded-3xl sm:border-2 sm:border-slate-300 sm:shadow-xl overflow-hidden transition-colors">
+    <div id="digital-app-container" class="max-w-md mx-auto min-h-screen bg-slate-50 pb-28 sm:rounded-3xl sm:border-2 sm:border-slate-300 sm:shadow-xl overflow-hidden transition-colors">
 
-      <header id="toolkit-home-top" class="card bg-white border-b-2 border-slate-200 px-3.5 py-3 space-y-2.5">
-        <div class="flex items-center justify-between gap-2">
-          <div class="flex items-center gap-2 min-w-0">
-            <div class="w-9 h-9 rounded-xl bg-blue-700 text-white flex items-center justify-center shadow-sm flex-shrink-0" aria-hidden="true">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M3 21h18"/><path d="M5 21V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v14"/><path d="M12 9v6"/><path d="M9 12h6"/>
-              </svg>
-            </div>
-            <h2 class="text-base sm:text-lg font-extrabold leading-tight truncate">My Hospital Toolkit</h2>
-          </div>
-          <button type="button" onclick="jumpToWhereToGo()" aria-label="Quick link to Where to Go hospital directions" class="min-h-[40px] px-2.5 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-900 border-2 border-blue-300 font-extrabold text-xs flex items-center gap-1.5 flex-shrink-0 transition">
-            <svg class="w-4 h-4 text-blue-700 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"/>
-              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+      <header id="toolkit-home-top" class="card bg-white border-b-2 border-slate-200 px-3.5 py-3 space-y-3">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="w-9 h-9 rounded-xl bg-blue-700 text-white flex items-center justify-center shadow-sm flex-shrink-0" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 21h18"/><path d="M5 21V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v14"/><path d="M12 9v6"/><path d="M9 12h6"/>
             </svg>
-            <span>Where to Go</span>
-          </button>
-        </div>
-
-        <!-- Mobile Thumb-Friendly Accessibility Controls with Clear On/Off Indicators -->
-        <div class="grid grid-cols-3 gap-1.5" role="group" aria-label="Accessibility Controls">
-          <button type="button" onclick="toggleAccessibilityMode('large-text', this)" id="btn-a11y-large" aria-pressed="false" aria-label="Larger Text, currently Off" class="card min-h-[44px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-0.5 transition">
-            <span class="flex items-center gap-1">
-              <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
-              <span>Text+</span>
-            </span>
-            <span id="a11y-state-large" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
-          </button>
-          <button type="button" onclick="toggleAccessibilityMode('dark-mode', this)" id="btn-a11y-dark" aria-pressed="false" aria-label="Dark Mode, currently Off" class="card min-h-[44px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-0.5 transition">
-            <span class="flex items-center gap-1">
-              <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-              <span>Dark</span>
-            </span>
-            <span id="a11y-state-dark" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
-          </button>
-          <button type="button" onclick="toggleAccessibilityMode('high-contrast', this)" id="btn-a11y-contrast" aria-pressed="false" aria-label="High Contrast Mode, currently Off" class="card min-h-[44px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-0.5 transition">
-            <span class="flex items-center gap-1">
-              <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg>
-              <span>Contrast</span>
-            </span>
-            <span id="a11y-state-contrast" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
-          </button>
+          </div>
+          <h2 class="text-base sm:text-lg font-extrabold leading-tight truncate">My Hospital Toolkit</h2>
         </div>
 
         <!-- Global Search Bar (P5 Design Response: Search & Discoverability) -->
-        <div class="pt-0.5 space-y-2">
+        <div class="space-y-2">
           <form role="search" onsubmit="handleGlobalSearchSubmit(event)" aria-label="Search My Hospital Toolkit" class="flex items-stretch gap-1.5">
             <label for="global-search-input" class="sr-only">What are you looking for?</label>
             <div class="relative flex-1 flex items-center min-w-0">
@@ -650,13 +612,64 @@
             class="hidden card rounded-2xl border-2 border-blue-300 bg-slate-50 p-2.5 space-y-2 shadow-md"
           ></div>
         </div>
+
+        <!-- NON-LINEAR COMMUNICATION-FIRST NAVIGATION HUB (5 Independent Categories) -->
+        <nav aria-label="How can we help you? Toolkit categories" class="space-y-2 pt-1 border-t border-slate-200">
+          <div>
+            <h3 class="text-sm font-extrabold text-slate-900 subtext">How can we help you?</h3>
+            <p class="text-xs text-slate-600 subtext">Choose the support you need at any time during your hospital visit.</p>
+          </div>
+
+          <!-- Most Prominent Primary Category: Help Me Communicate -->
+          <button
+            type="button"
+            onclick="showTab('communicate')"
+            id="tab-communicate"
+            aria-current="page"
+            class="w-full min-h-[54px] px-3.5 py-2.5 rounded-xl border-2 border-blue-700 bg-blue-700 text-white font-extrabold text-sm flex items-center justify-between gap-2.5 shadow-sm transition ring-2 ring-blue-200"
+          >
+            <span class="flex items-center gap-2.5 text-left">
+              <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              <span>
+                <span class="block leading-tight">Help Me Communicate</span>
+                <span class="block text-xs font-semibold opacity-95 leading-tight">Show staff what you need.</span>
+              </span>
+            </span>
+            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+
+          <!-- 4 Independent Supporting Categories (Non-Linear 2x2 Grid) -->
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" onclick="showTab('wayfinding')" id="tab-wayfinding" aria-current="false" class="card min-h-[46px] px-2.5 py-2 rounded-xl border-2 border-slate-300 bg-white text-slate-900 font-extrabold text-xs hover:border-blue-500 flex items-center gap-2 text-left transition">
+              <svg class="w-4 h-4 text-blue-700 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              <span class="leading-tight">Directions</span>
+            </button>
+
+            <button type="button" onclick="showTab('prepare')" id="tab-prepare" aria-current="false" class="card min-h-[46px] px-2.5 py-2 rounded-xl border-2 border-slate-300 bg-white text-slate-900 font-extrabold text-xs hover:border-blue-500 flex items-center gap-2 text-left transition">
+              <svg class="w-4 h-4 text-blue-700 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span class="leading-tight">Visit Guide</span>
+            </button>
+
+            <button type="button" onclick="showTab('checklist')" id="tab-checklist" aria-current="false" class="card min-h-[46px] px-2.5 py-2 rounded-xl border-2 border-slate-300 bg-white text-slate-900 font-extrabold text-xs hover:border-blue-500 flex items-center gap-2 text-left transition">
+              <svg class="w-4 h-4 text-blue-700 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
+              <span class="leading-tight">Checklist</span>
+            </button>
+
+            <button type="button" onclick="showTab('accessibility')" id="tab-accessibility" aria-current="false" class="card min-h-[46px] px-2.5 py-2 rounded-xl border-2 border-slate-300 bg-white text-slate-900 font-extrabold text-xs hover:border-blue-500 flex items-center gap-2 text-left transition">
+              <svg class="w-4 h-4 text-blue-700 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg>
+              <span class="leading-tight">Accessibility Support</span>
+            </button>
+          </div>
+        </nav>
       </header>
 
       <main class="px-3.5 mt-3.5">
         <!-- =============================================================== -->
-        <!-- TAB 1 (PRIMARY): BLENDED COMMUNICATION & WAYFINDING             -->
+        <!-- CATEGORY 1 (PRIMARY): HELP ME COMMUNICATE (TALK CARDS & TIPS)   -->
         <!-- =============================================================== -->
-        <section id="view-wayfinding" class="space-y-3.5">
+        <section id="view-communicate" class="space-y-3.5">
           <!-- UNIFIED "SHOW TO STAFF" DISPLAY CARD -->
           <div id="selected-banner" class="card bg-blue-50 border-2 border-blue-700 rounded-2xl p-3.5 space-y-3 shadow-sm">
             <div class="flex items-center gap-3 min-w-0">
@@ -682,55 +695,85 @@
               </button>
             </div>
 
-            <!-- Simple 3-Step Visual Route Bar (Only visible when a destination is tapped) -->
+            <!-- Simple 3-Step Visual Route Bar (Only visible when a destination is shown to staff) -->
             <div id="wayfinding-route-display" class="hidden pt-2.5 border-t border-blue-200"></div>
           </div>
 
-          <!-- PART A: TALK TO STAFF (8 Clean Mobile Icon Cards — 2 Columns) -->
+          <!-- TALK CARDS (Immediate Access — 8 Clean Icon Cards) -->
           <div id="blended-talk-panel" class="card bg-white border-2 border-slate-200 rounded-2xl p-3.5 space-y-2.5 shadow-sm">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 class="text-sm font-extrabold uppercase tracking-wide text-slate-800 subtext flex items-center gap-2">
+            <div class="space-y-0.5">
+              <h3 class="text-base font-extrabold text-slate-900 subtext flex items-center gap-2">
                 <svg class="w-5 h-5 text-blue-700 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
                 </svg>
-                <span>Talk to Staff</span>
+                <span>Talk Cards</span>
               </h3>
-              <button type="button" onclick="jumpToWhereToGo()" class="text-xs font-extrabold text-blue-700 hover:underline flex items-center gap-1">
-                <span>Jump to Where to Go</span>
-                <span aria-hidden="true">➔</span>
-              </button>
+              <p class="text-xs text-slate-600 subtext">Tap a card to show staff what you need.</p>
             </div>
             <div class="grid grid-cols-2 gap-2.5" id="cards-grid"></div>
           </div>
 
-          <!-- PART B: WHERE TO GO (Mobile-First Vertical Department Cards) -->
+          <!-- COMMUNICATION TIPS (Plain-Language Support) -->
+          <div id="view-comm-tips" class="card bg-white border-2 border-slate-200 rounded-2xl p-3.5 space-y-3 shadow-sm">
+            <div class="border-b border-slate-200 pb-2.5 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-base font-extrabold">Communication Tips</h3>
+                <p class="text-slate-600 subtext text-xs">Simple ways to ask for clear information and support.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" onclick="stopSpeaking()" id="btn-stop-reading-info" aria-label="Stop Reading audio" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 text-red-950 border-2 border-red-300 font-bold text-xs flex items-center gap-1.5 transition">
+                  <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+                  <span>Stop Reading</span>
+                </button>
+                <button type="button" onclick="speakEasyInfo()" aria-label="Read All Aloud communication tips" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs flex items-center gap-1.5 transition">
+                  <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                  <span>Read All Aloud</span>
+                </button>
+              </div>
+            </div>
+            <div class="space-y-2.5" id="digital-info-list"></div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- CATEGORY 2: FIND MY WAY (SUPPORTING WAYFINDING DIRECTORY)       -->
+        <!-- =============================================================== -->
+        <section id="view-wayfinding" class="hidden space-y-3.5">
           <div id="blended-go-panel" class="card bg-white border-2 border-slate-200 rounded-2xl p-3.5 space-y-3 shadow-sm">
-            <div class="space-y-2">
-              <h3 class="text-sm font-extrabold uppercase tracking-wide text-slate-800 subtext flex items-center gap-2">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
+              <h3 class="text-base font-extrabold text-slate-900 subtext flex items-center gap-2">
                 <svg class="w-5 h-5 text-blue-700 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <circle cx="12" cy="12" r="10"/>
                   <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
                 </svg>
-                <span>Where to Go</span>
+                <span>Directions</span>
               </h3>
-              <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter departments by floor">
-                <button type="button" onclick="filterWayfindingFloor('all')" id="floor-btn-all" aria-pressed="true" aria-label="Show all floors" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-blue-700 text-white transition">
-                  All Floors
-                </button>
-                <button type="button" onclick="filterWayfindingFloor('Floor 1 (Ground)')" id="floor-btn-f1" aria-pressed="false" aria-label="Filter by Floor 1 Ground" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-800 border border-slate-300 hover:bg-slate-200 transition">
-                  Floor 1
-                </button>
-                <button type="button" onclick="filterWayfindingFloor('Floor 2')" id="floor-btn-f2" aria-pressed="false" aria-label="Filter by Floor 2 Clinics" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-800 border border-slate-300 hover:bg-slate-200 transition">
-                  Floor 2
-                </button>
-                <button type="button" onclick="filterWayfindingFloor('All Floors')" id="floor-btn-multi" aria-pressed="false" aria-label="Filter by Washrooms and Quiet Waiting" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-800 border border-slate-300 hover:bg-slate-200 transition">
-                  Support
-                </button>
-                <button type="button" onclick="jumpToEmergencyWayfinding()" aria-label="Emergency Department Floor 1 West directions" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-red-50 text-red-950 border-2 border-red-400 hover:bg-red-100 flex items-center gap-1 transition">
-                  <span aria-hidden="true">✚</span>
-                  <span>Emergency</span>
-                </button>
-              </div>
+              <button type="button" onclick="showTab('communicate')" class="text-xs font-extrabold text-blue-700 hover:underline">
+                ⬅ Back to Toolkit
+              </button>
+            </div>
+
+            <!-- Inline Selected Destination Directions Card -->
+            <div id="wayfinding-selected-card" class="hidden hc-callout p-3 rounded-xl bg-blue-50 border-2 border-blue-600 space-y-2.5"></div>
+
+            <!-- Floor Filters -->
+            <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter departments by floor">
+              <button type="button" onclick="filterWayfindingFloor('all')" id="floor-btn-all" aria-pressed="true" aria-label="Show all floors" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-blue-700 text-white transition">
+                All Floors
+              </button>
+              <button type="button" onclick="filterWayfindingFloor('Floor 1 (Ground)')" id="floor-btn-f1" aria-pressed="false" aria-label="Filter by Floor 1 Ground" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-800 border border-slate-300 hover:bg-slate-200 transition">
+                Floor 1
+              </button>
+              <button type="button" onclick="filterWayfindingFloor('Floor 2')" id="floor-btn-f2" aria-pressed="false" aria-label="Filter by Floor 2 Clinics" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-800 border border-slate-300 hover:bg-slate-200 transition">
+                Floor 2
+              </button>
+              <button type="button" onclick="filterWayfindingFloor('All Floors')" id="floor-btn-multi" aria-pressed="false" aria-label="Filter by Support Services including Washrooms and Quiet Waiting" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-800 border border-slate-300 hover:bg-slate-200 transition">
+                Support Services
+              </button>
+              <button type="button" onclick="jumpToEmergencyWayfinding()" aria-label="Emergency Department Floor 1 West directions" class="min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-extrabold bg-red-50 text-red-950 border-2 border-red-400 hover:bg-red-100 flex items-center gap-1 transition">
+                <span aria-hidden="true">✚</span>
+                <span>Emergency</span>
+              </button>
             </div>
 
             <!-- Destination Buttons List (Mobile-First Single Column) -->
@@ -754,33 +797,77 @@
           </div>
         </section>
 
-        <!-- Hidden legacy container alias so showTab('cards') opens the blended view -->
+        <!-- Hidden legacy container alias -->
         <section id="view-cards" class="hidden"></section>
 
-        <!-- TAB 2: APPOINTMENT CHECKLIST (Expandable Categories + N/A Toggle + Reset Confirmation) -->
-        <section id="view-checklist" class="hidden card bg-white border-2 border-slate-200 rounded-2xl p-4 sm:p-5 space-y-4 shadow-sm">
-          <div class="flex flex-wrap items-center justify-between gap-2">
+        <!-- =============================================================== -->
+        <!-- CATEGORY 3: PREPARE FOR MY VISIT (NON-LINEAR TOPICS & WORDS)    -->
+        <!-- =============================================================== -->
+        <section id="view-prepare" class="hidden space-y-3.5">
+          <div class="card bg-white border-2 border-slate-200 rounded-2xl p-4 space-y-3.5 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
+              <div>
+                <h2 class="text-lg font-extrabold">Visit Guide</h2>
+                <p class="text-slate-600 subtext text-xs">Explore helpful visit topics in any order — no steps required.</p>
+              </div>
+              <button type="button" onclick="showTab('communicate')" class="text-xs font-extrabold text-blue-700 hover:underline">
+                ⬅ Back to Toolkit
+              </button>
+            </div>
+
+            <!-- Independent Non-Linear Visit Topics (No Step Numbers or Next/Back Sequence) -->
+            <div id="prepare-topics-list" class="space-y-3"></div>
+          </div>
+
+          <!-- Understanding Hospital Words -->
+          <div id="view-info" class="card bg-white border-2 border-slate-200 rounded-2xl p-4 space-y-3 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
+              <h3 class="text-base font-extrabold">Understanding Hospital Words</h3>
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" onclick="stopSpeaking()" id="btn-stop-reading-words" aria-label="Stop Reading hospital words audio" class="min-h-[36px] px-3 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-red-950 border border-red-300 font-bold text-xs flex items-center gap-1.5 transition">
+                  <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+                  <span>Stop Reading</span>
+                </button>
+                <button type="button" onclick="speakHospitalWords()" aria-label="Read All Aloud hospital words" class="min-h-[36px] px-3 py-1 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 transition">
+                  <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                  <span>Read All Aloud</span>
+                </button>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 gap-2.5" id="digital-words-list"></div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- CATEGORY 4: APPOINTMENT CHECKLIST                               -->
+        <!-- =============================================================== -->
+        <section id="view-checklist" class="hidden card bg-white border-2 border-slate-200 rounded-2xl p-4 space-y-4 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
             <div>
-              <h2 class="text-xl font-extrabold">My Hospital Checklist</h2>
-              <p class="text-slate-600 subtext text-xs sm:text-sm">Check off items, mark items Not Applicable (N/A), or add your own below. Stored privately on your device only.</p>
+              <h2 class="text-lg font-extrabold">Checklist</h2>
+              <p class="text-slate-600 subtext text-xs">Check off items, mark N/A, or add your own. Stored privately on your device.</p>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5">
-              <button type="button" onclick="expandAllChecklistSections(true)" class="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 text-xs font-bold">
-                Open All
-              </button>
-              <button type="button" onclick="expandAllChecklistSections(false)" class="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 text-xs font-bold">
-                Close All
-              </button>
-              <button type="button" onclick="resetChecklistProgress()" aria-label="Reset entire checklist" class="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 text-xs font-bold">
-                ↺ Reset
-              </button>
-            </div>
+            <button type="button" onclick="showTab('communicate')" class="text-xs font-extrabold text-blue-700 hover:underline">
+              ⬅ Back to Toolkit
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button type="button" onclick="expandAllChecklistSections(true)" class="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 text-xs font-bold">
+              Open All
+            </button>
+            <button type="button" onclick="expandAllChecklistSections(false)" class="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 text-xs font-bold">
+              Close All
+            </button>
+            <button type="button" onclick="resetChecklistProgress()" aria-label="Reset entire checklist" class="min-h-[36px] px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 text-xs font-bold">
+              ↺ Reset
+            </button>
           </div>
 
           <!-- Compact Progress Bar (Accounts for Applicable Items Only) -->
           <div class="hc-callout p-3 rounded-xl bg-blue-50 border border-blue-200 space-y-1.5">
             <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold">
-              <span class="text-blue-950 subtext">Applicable Progress</span>
+              <span class="text-blue-950 subtext">Applicable Items Checked</span>
               <span id="checklist-progress-label" class="text-blue-800 subtext" aria-live="polite">0 of 15 applicable completed (0%)</span>
             </div>
             <div class="w-full h-2.5 rounded-full bg-white border border-blue-300 overflow-hidden" role="progressbar" aria-label="Checklist completion progress for applicable items" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="checklist-progressbar">
@@ -789,8 +876,8 @@
           </div>
 
           <!-- Fasting & Appointment-Specific Instructions Reminder -->
-          <div class="hc-callout px-3.5 py-2.5 rounded-xl bg-amber-50 border border-amber-300 flex items-start sm:items-center gap-2.5 text-xs text-amber-950 subtext">
-            <svg class="w-4 h-4 text-amber-900 flex-shrink-0 mt-0.5 sm:mt-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <div class="hc-callout px-3.5 py-2.5 rounded-xl bg-amber-50 border border-amber-300 flex items-start gap-2.5 text-xs text-amber-950 subtext">
+            <svg class="w-4 h-4 text-amber-900 flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
             </svg>
             <span><strong>Fasting &amp; Preparation Reminder:</strong> Check your appointment letter before eating or drinking, and always follow your hospital's appointment-specific instructions.</span>
@@ -830,73 +917,56 @@
           <div id="checklist-categories-container" class="space-y-2.5"></div>
         </section>
 
-        <!-- TAB 3: VISIT STEPS + EASY INFO & HOSPITAL WORDS -->
-        <section id="view-guide" aria-labelledby="step-title" class="hidden space-y-4">
-          <div class="card bg-white border-2 border-slate-200 rounded-2xl p-5 text-center space-y-4 shadow-sm">
+        <!-- =============================================================== -->
+        <!-- CATEGORY 5: ACCESSIBILITY SUPPORT (DISPLAY, AUDIO & LANGUAGE)   -->
+        <!-- =============================================================== -->
+        <section id="view-accessibility" class="hidden space-y-3.5">
+          <div class="card bg-white border-2 border-slate-200 rounded-2xl p-4 space-y-4 shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
-              <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-extrabold uppercase" id="step-count" aria-live="polite">
-                Step 1 of 4
-              </span>
-              <button type="button" onclick="showTab('wayfinding')" class="text-xs font-extrabold text-blue-700 hover:underline flex items-center gap-1">
-                <span>Back to Talk &amp; Find My Way</span>
-                <span aria-hidden="true">➔</span>
-              </button>
-            </div>
-            <div class="grid grid-cols-2 gap-2" id="digital-step-dots" role="group" aria-label="Hospital visit steps"></div>
-            <div class="w-16 h-16 mx-auto rounded-2xl bg-blue-50 border-2 border-blue-200 text-blue-700 flex items-center justify-center" id="step-icon" aria-hidden="true"></div>
-            <h2 class="text-xl sm:text-2xl font-extrabold" id="step-title">
-              Prepare at Home
-            </h2>
-            <p class="text-sm sm:text-base text-slate-700 subtext max-w-lg mx-auto" id="step-desc">
-              Pack your essentials before coming in.
-            </p>
-
-            <ul id="step-items" class="max-w-lg mx-auto text-left space-y-2" aria-label="Key actions for this step"></ul>
-
-            <div id="step-next-prompt" class="hc-callout max-w-lg mx-auto p-3 rounded-xl bg-blue-50 border border-blue-200 text-left flex items-center gap-2">
-              <span class="text-base font-extrabold text-blue-800 subtext" aria-hidden="true">➔</span>
-              <p class="text-xs sm:text-sm font-bold text-blue-950 subtext" id="step-next-text">
-                Next: Arrive at Main Reception (Floor 1).
-              </p>
-            </div>
-
-            <div id="step-wayfinding-callout" class="hidden"></div>
-
-            <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
-              <button type="button" onclick="changeStep(-1)" id="btn-prev" class="card min-h-[42px] px-4 py-2 rounded-xl border-2 border-slate-300 font-bold text-sm disabled:opacity-40">
-                ⬅ Back
-              </button>
-              <button type="button" onclick="speakStep()" aria-label="Read Aloud this visit stage" class="min-h-[44px] px-4 py-2 rounded-xl bg-amber-100 text-amber-950 border-2 border-amber-300 font-bold text-xs sm:text-sm flex items-center gap-1.5">
-                <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                <span>Read Aloud</span>
-              </button>
-              <button type="button" onclick="changeStep(1)" id="btn-next" class="min-h-[42px] px-5 py-2 rounded-xl bg-blue-700 text-white font-bold text-sm">
-                Next ➔
-              </button>
-            </div>
-          </div>
-
-          <!-- Easy Information & Hospital Words (Inside Tab 3) -->
-          <div id="view-info" class="card bg-white border-2 border-slate-200 rounded-2xl p-4 sm:p-5 space-y-4 shadow-sm">
-            <div class="border-b border-slate-200 pb-2.5 flex flex-wrap items-center justify-between gap-2">
               <div>
-                <h3 class="text-lg sm:text-xl font-extrabold">Easy Information &amp; Hospital Words</h3>
-                <p class="text-slate-600 subtext text-xs sm:text-sm">Plain-language communication tips and common hospital terms.</p>
+                <h2 class="text-lg font-extrabold">Accessibility Support</h2>
+                <p class="text-slate-600 subtext text-xs">Customize text size, colours, audio read-aloud, and offline print options.</p>
               </div>
-              <div class="flex flex-wrap items-center gap-1.5">
-                <button type="button" onclick="stopSpeaking()" id="btn-stop-reading-info" aria-label="Stop Reading audio" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 text-red-950 border-2 border-red-300 font-bold text-xs flex items-center gap-1.5 transition">
-                  <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
-                  <span>Stop Reading</span>
+              <button type="button" onclick="showTab('communicate')" class="text-xs font-extrabold text-blue-700 hover:underline">
+                ⬅ Back to Toolkit
+              </button>
+            </div>
+
+            <!-- Display & Reading Preferences with Clear On/Off Indicators -->
+            <div class="space-y-2">
+              <h3 class="text-xs font-extrabold uppercase tracking-wide text-slate-700 subtext">Display &amp; Reading Controls</h3>
+              <div class="grid grid-cols-3 gap-2" role="group" aria-label="Accessibility Controls">
+                <button type="button" onclick="toggleAccessibilityMode('large-text', this)" id="btn-a11y-large" aria-pressed="false" aria-label="Larger Text, currently Off" class="card min-h-[60px] px-2 py-2 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-1 text-center transition">
+                  <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                  <span class="leading-tight">Larger Text</span>
+                  <span id="a11y-state-large" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
                 </button>
-                <button type="button" onclick="speakEasyInfo()" aria-label="Read All Aloud easy information and hospital words" class="min-h-[38px] px-3.5 py-1.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs flex items-center gap-1.5 transition">
-                  <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                  <span>Read All Aloud</span>
+                <button type="button" onclick="toggleAccessibilityMode('dark-mode', this)" id="btn-a11y-dark" aria-pressed="false" aria-label="Dark Mode, currently Off" class="card min-h-[60px] px-2 py-2 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-1 text-center transition">
+                  <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                  <span class="leading-tight">Dark Mode</span>
+                  <span id="a11y-state-dark" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
+                </button>
+                <button type="button" onclick="toggleAccessibilityMode('high-contrast', this)" id="btn-a11y-contrast" aria-pressed="false" aria-label="High Contrast, currently Off" class="card min-h-[60px] px-2 py-2 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-1 text-center transition">
+                  <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg>
+                  <span class="leading-tight">High Contrast</span>
+                  <span id="a11y-state-contrast" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
                 </button>
               </div>
             </div>
-            <div class="space-y-2.5" id="digital-info-list"></div>
 
-            <!-- Language Support & Interpreter Note (No Inaccurate Auto-Translation) -->
+            <!-- Read-Aloud Audio Support -->
+            <div class="card p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2">
+              <div class="space-y-0.5">
+                <div class="font-extrabold text-xs sm:text-sm">Read-Aloud Audio Support</div>
+                <p class="text-xs text-slate-600 subtext">Tap any <strong>Read Aloud</strong> button on Talk Cards, directions, or tips to hear text spoken aloud.</p>
+              </div>
+              <button type="button" onclick="stopSpeaking()" id="btn-stop-reading-a11y" aria-label="Stop Reading audio" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 text-red-950 border-2 border-red-300 font-bold text-xs flex items-center gap-1.5 transition">
+                <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+                <span>Stop Reading</span>
+              </button>
+            </div>
+
+            <!-- Language Support & Free Hospital Interpreter Note -->
             <div id="language-support-note" class="hc-callout p-3 rounded-xl bg-blue-50 border border-blue-200 flex items-start gap-2.5 text-xs text-blue-950 subtext">
               <svg class="w-4 h-4 text-blue-700 flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
@@ -907,63 +977,52 @@
               </div>
             </div>
 
-            <div class="pt-3 border-t border-slate-200 space-y-2.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <h3 class="text-base sm:text-lg font-extrabold">Understanding Hospital Words</h3>
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <button type="button" onclick="stopSpeaking()" id="btn-stop-reading-words" aria-label="Stop Reading hospital words audio" class="min-h-[36px] px-3 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-red-950 border border-red-300 font-bold text-xs flex items-center gap-1.5 transition">
-                    <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
-                    <span>Stop Reading</span>
-                  </button>
-                  <button type="button" onclick="speakHospitalWords()" aria-label="Read All Aloud hospital words" class="min-h-[36px] px-3 py-1 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 transition">
-                    <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                    <span>Read All Aloud</span>
-                  </button>
-                </div>
+            <!-- Offline Physical Booklet & PDF Access -->
+            <div class="card p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+              <div class="font-extrabold text-xs sm:text-sm">Paper Booklet (Works Without a Phone)</div>
+              <p class="text-xs text-slate-600 subtext">Preview or download the matching 8-page A5 printable booklet.</p>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" onclick="switchMainView('booklet-preview')" class="min-h-[42px] px-3 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-extrabold text-xs">
+                  Open Booklet
+                </button>
+                <button type="button" onclick="downloadPdfFile('My-Hospital-Toolkit-A5-Booklet.pdf')" class="min-h-[42px] px-3 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs">
+                  Download A5 PDF
+                </button>
               </div>
-              <div class="grid grid-cols-1 gap-2.5" id="digital-words-list"></div>
             </div>
           </div>
         </section>
 
         <!-- Single Compact Demonstration Note -->
         <aside class="card mt-4 bg-amber-50 border border-amber-300 rounded-xl px-3.5 py-2.5 flex items-center justify-between gap-2 text-xs text-amber-950 subtext" aria-label="Wayfinding Demonstration Disclaimer">
-          <span><strong>Demonstration Prototype:</strong> Routes, floors, and colour/shape zones are examples. Confirm at Main Reception.</span>
+          <span><strong>Demonstration Prototype:</strong> Hospital routes, floors, and colour/shape zones are examples. Confirm at Main Reception.</span>
           <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="px-2.5 py-1 rounded-lg bg-white border border-amber-400 text-slate-900 font-extrabold text-xs flex-shrink-0">
             ⬆ Top
           </button>
         </aside>
       </main>
 
-      <!-- MOBILE-FIRST STICKY BOTTOM TAB BAR (Thumb-Friendly Primary Navigation) -->
-      <nav id="mobile-bottom-nav" class="fixed bottom-0 left-0 right-0 z-40 bg-white border-t-2 border-slate-300 shadow-lg" aria-label="Digital Toolkit Sections">
-        <div class="max-w-md mx-auto grid grid-cols-3 gap-1.5 px-2.5 py-2">
-          <button type="button" onclick="showTab('wayfinding')" id="tab-wayfinding" aria-current="page" class="min-h-[54px] px-2 py-1.5 rounded-xl border-2 border-blue-700 bg-blue-700 text-white font-extrabold text-xs flex flex-col items-center justify-center gap-1 shadow-sm transition">
-            <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"/>
-              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
-            </svg>
-            <span class="leading-tight text-center">Talk &amp; Find My Way</span>
+      <!-- ALWAYS-ACCESSIBLE MOBILE BOTTOM BAR (Independent Talk to Staff & Directions Options) -->
+      <nav id="mobile-bottom-nav" class="fixed bottom-0 left-0 right-0 z-40 bg-white border-t-2 border-slate-300 shadow-lg" aria-label="Quick Toolkit Navigation">
+        <div class="max-w-md mx-auto grid grid-cols-4 gap-1.5 px-2 py-2">
+          <button type="button" onclick="showTab('communicate')" id="bnav-communicate" aria-current="page" class="min-h-[54px] px-1 py-1 rounded-xl border-2 border-blue-700 bg-blue-700 text-white font-extrabold text-xs flex flex-col items-center justify-center gap-0.5 shadow-sm transition">
+            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span class="leading-tight text-center">Talk to Staff</span>
           </button>
 
-          <button type="button" onclick="showTab('checklist')" id="tab-checklist" aria-current="false" class="card min-h-[54px] px-2 py-1.5 rounded-xl border-2 border-slate-300 bg-white text-slate-800 font-extrabold text-xs hover:border-blue-500 flex flex-col items-center justify-center gap-1 transition">
-            <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="4" y="4" width="16" height="16" rx="2"/>
-              <path d="M9 12l2 2 4-4"/>
-            </svg>
+          <button type="button" onclick="showTab('wayfinding')" id="bnav-wayfinding" aria-current="false" class="card min-h-[54px] px-1 py-1 rounded-xl border-2 border-slate-300 bg-white text-slate-800 font-extrabold text-xs hover:border-blue-500 flex flex-col items-center justify-center gap-0.5 transition">
+            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            <span class="leading-tight text-center">Directions</span>
+          </button>
+
+          <button type="button" onclick="showTab('checklist')" id="bnav-checklist" aria-current="false" class="card min-h-[54px] px-1 py-1 rounded-xl border-2 border-slate-300 bg-white text-slate-800 font-extrabold text-xs hover:border-blue-500 flex flex-col items-center justify-center gap-0.5 transition">
+            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
             <span class="leading-tight text-center">Checklist</span>
           </button>
 
-          <button type="button" onclick="showTab('guide')" id="tab-guide" aria-current="false" class="card min-h-[54px] px-2 py-1.5 rounded-xl border-2 border-slate-300 bg-white text-slate-800 font-extrabold text-xs hover:border-blue-500 flex flex-col items-center justify-center gap-1 transition">
-            <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="8" y1="6" x2="21" y2="6"/>
-              <line x1="8" y1="12" x2="21" y2="12"/>
-              <line x1="8" y1="18" x2="21" y2="18"/>
-              <line x1="3" y1="6" x2="3.01" y2="6"/>
-              <line x1="3" y1="12" x2="3.01" y2="12"/>
-              <line x1="3" y1="18" x2="3.01" y2="18"/>
-            </svg>
-            <span class="leading-tight text-center">Visit Steps</span>
+          <button type="button" onclick="showTab('accessibility')" id="bnav-accessibility" aria-current="false" class="card min-h-[54px] px-1 py-1 rounded-xl border-2 border-slate-300 bg-white text-slate-800 font-extrabold text-xs hover:border-blue-500 flex flex-col items-center justify-center gap-0.5 transition">
+            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg>
+            <span class="leading-tight text-center">Accessibility Support</span>
           </button>
         </div>
       </nav>
@@ -996,7 +1055,7 @@
           </p>
         </div>
         <button type="button" onclick="switchMainView('digital')" class="min-h-[42px] px-4 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm">
-          ⬅ Back to V2 Digital Toolkit
+          ⬅ Back to Toolkit
         </button>
       </div>
 
@@ -1202,6 +1261,30 @@
                 <td class="p-3 font-semibold">P5</td>
                 <td class="p-3 font-extrabold text-blue-800">Implemented in V2 (Requires V2 Testing)</td>
               </tr>
+              <tr class="bg-blue-50/60">
+                <td class="p-3 font-mono font-extrabold text-blue-800">F12</td>
+                <td class="p-3 font-bold">Restrictive sequential navigation &amp; communication priority</td>
+                <td class="p-3">Removed mandatory numbered steps (Step 1 of 4) and repositioned the toolkit as communication-first: <strong>Help Me Communicate</strong> is primary on the homepage with immediate access to Talk Cards and 5 non-linear categories usable in any order.</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-red-100 text-red-900 font-extrabold">High</span></td>
+                <td class="p-3 font-semibold">P1–P5</td>
+                <td class="p-3 font-extrabold text-blue-800">Implemented in V2 (Requires V2 Testing)</td>
+              </tr>
+              <tr class="bg-blue-50/40">
+                <td class="p-3 font-mono font-extrabold text-blue-800">F13</td>
+                <td class="p-3 font-bold">Terminology clarity, abbreviations &amp; navigation separation</td>
+                <td class="p-3">Separated <strong>Talk to Staff</strong> and <strong>Directions</strong> in bottom navigation; renamed controls to plain language (<em>Larger Text</em>, <em>Dark Mode</em>, <em>High Contrast</em>, <em>Visit Guide</em>, <em>Find Hospital Directions</em>, <em>Support Services</em>); updated Talk Card labels (<em>Call my support person</em>, <em>Please use simple words</em>, <em>I need a quiet break</em>); moved research findings and developer controls out of patient-facing navigation.</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-amber-100 text-amber-950 font-extrabold">Medium</span></td>
+                <td class="p-3 font-semibold">V2 Accessibility Audit</td>
+                <td class="p-3 font-extrabold text-blue-800">Additional Refinement (Requires V2 Testing)</td>
+              </tr>
+              <tr class="bg-blue-50/60">
+                <td class="p-3 font-mono font-extrabold text-blue-800">F14</td>
+                <td class="p-3 font-bold">Cross-interface label consistency &amp; reduced cognitive load</td>
+                <td class="p-3">Standardized labels across homepage, bottom nav, search results, and booklet (<strong>Directions</strong>, <strong>Checklist</strong>, <strong>Visit Guide</strong>, <strong>Accessibility Support</strong>); simplified primary card description to <em>"Show staff what you need."</em>; changed Talk Cards heading to sentence case with supporting text; removed duplicate top-bar and inline navigation shortcuts; increased bottom scroll clearance above the fixed nav.</td>
+                <td class="p-3"><span class="px-2 py-0.5 rounded bg-amber-100 text-amber-950 font-extrabold">Medium</span></td>
+                <td class="p-3 font-semibold">Final V2 Polish</td>
+                <td class="p-3 font-extrabold text-blue-800">Final Refinement (Requires V2 Testing)</td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -1264,29 +1347,34 @@
   <!-- FOOTER: QUICK BOOKLET ACCESS & SEPARATE DEVELOPER SECTION LINK        -->
   <!-- ===================================================================== -->
   <footer class="no-print border-t border-slate-300 bg-white px-4 py-4">
-    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
-      <div>
-        <strong>My Hospital Toolkit (Version 2)</strong> · Outpatient Pilot Prototype · Wayfinding zones and directions are demonstration examples.
+    <div class="max-w-7xl mx-auto space-y-3 text-xs text-slate-600">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <strong>My Hospital Toolkit (Version 2)</strong> · Outpatient Pilot Prototype · Wayfinding zones and directions are demonstration examples.
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" onclick="switchMainView('digital'); showTab('communicate');" class="font-bold text-blue-700 hover:underline">
+            Talk to Staff
+          </button>
+          <span aria-hidden="true">·</span>
+          <button type="button" onclick="jumpToWhereToGo();" class="font-bold text-blue-700 hover:underline">
+            Directions
+          </button>
+          <span aria-hidden="true">·</span>
+          <button type="button" onclick="switchMainView('booklet-preview')" class="font-bold text-blue-700 hover:underline">
+            Printable Booklet Preview
+          </button>
+          <span aria-hidden="true">·</span>
+          <button type="button" onclick="downloadPdfFile('My-Hospital-Toolkit-A5-Booklet.pdf')" class="font-bold text-emerald-700 hover:underline">
+            Download A5 Booklet PDF
+          </button>
+        </div>
       </div>
-      <div class="flex flex-wrap items-center gap-3">
-        <button type="button" onclick="switchMainView('digital'); showTab('wayfinding');" class="font-bold text-blue-700 hover:underline">
-          Talk &amp; Find My Way
-        </button>
-        <span aria-hidden="true">·</span>
-        <button type="button" onclick="jumpToWhereToGo();" class="font-bold text-blue-700 hover:underline">
-          Where to Go
-        </button>
-        <span aria-hidden="true">·</span>
-        <button type="button" onclick="switchMainView('booklet-preview')" class="font-bold text-blue-700 hover:underline">
-          Printable Booklet Preview
-        </button>
-        <span aria-hidden="true">·</span>
-        <button type="button" onclick="downloadPdfFile('My-Hospital-Toolkit-A5-Booklet.pdf')" class="font-bold text-emerald-700 hover:underline">
-          Download A5 Booklet (PDF)
-        </button>
-        <span aria-hidden="true">·</span>
-        <button type="button" onclick="switchMainView('findings')" class="font-bold text-indigo-800 hover:underline">
-          Usability Findings (P1–P5)
+      <!-- Project & Research Documentation (Separated outside patient-facing navigation) -->
+      <div class="pt-2 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+        <span>Project &amp; Research Documentation (Not part of patient navigation):</span>
+        <button type="button" onclick="switchMainView('findings')" class="font-bold text-slate-700 hover:text-blue-700 hover:underline">
+          View V1 Usability Findings &amp; V2 Design Refinements (P1–P5)
         </button>
       </div>
     </div>
@@ -1555,12 +1643,12 @@
     const CARDS = [
       { iconKey: 'speak-slowly', icon: '🐢', category: 'Pace', shortLabel: 'Speak slowly', text: 'Please speak slowly.' },
       { iconKey: 'write-down', icon: '✍️', category: 'Notes', shortLabel: 'Write it down', text: 'Please write that down.' },
-      { iconKey: 'dont-understand', icon: '🤔', category: 'Simple', shortLabel: 'Simple words', text: 'Please use simple words.' },
+      { iconKey: 'dont-understand', icon: '🤔', category: 'Simple', shortLabel: 'Please use simple words', text: 'Please use simple words.' },
       { iconKey: 'in-pain', icon: '⚡', category: 'Urgent', shortLabel: 'I am in pain', text: 'I am in pain.' },
-      { iconKey: 'need-break', icon: '✋', category: 'Rest', shortLabel: 'Quiet break', text: 'I need a quiet break.' },
-      { iconKey: 'what-next', icon: '❓', category: 'Next', shortLabel: 'What is next?', text: 'What happens next?' },
+      { iconKey: 'need-break', icon: '✋', category: 'Rest', shortLabel: 'I need a quiet break', text: 'I need a quiet break.' },
+      { iconKey: 'what-next', icon: '❓', category: 'Next', shortLabel: 'What happens next?', text: 'What happens next?' },
       { iconKey: 'find-room', icon: '🧭', category: 'Room', shortLabel: 'Find my room', text: 'Can you help me find my room?' },
-      { iconKey: 'call-support', icon: '🤝', category: 'Helper', shortLabel: 'Call helper', text: 'Please call my support person.' }
+      { iconKey: 'call-support', icon: '🤝', category: 'Support', shortLabel: 'Call my support person', text: 'Please call my support person.' }
     ];
 
     // Booklet Page 5 Print Lists (Preserved for 8-Page A5 Booklet)
@@ -1910,10 +1998,10 @@
     const PAGE_TITLES = [
       '',
       'Page 1: Front Cover',
-      'Page 2: Where to Go & Wall Signs Key',
-      'Page 3: Visit Steps & Destination Card',
-      'Page 4: Talk Cards — Show to Staff',
-      'Page 5: My Hospital Checklist',
+      'Page 2: Directions & Wall Signs Key',
+      'Page 3: Visit Guide & Destination Card',
+      'Page 4: Help Me Communicate — Talk Cards',
+      'Page 5: Checklist',
       'Page 6: Easy Information & Hospital Words',
       'Page 7: My Questions and Next Steps',
       'Page 8: Back Cover'
@@ -1921,50 +2009,49 @@
 
     function renderBookletPageHTML(pageNum, extraClasses = '') {
       const qrSvg = getQRMarkup();
-      const stageShortNames = ['Prepare', 'Find', 'Check', 'Review'];
 
       // -----------------------------------------------------------------------
-      // PAGE 1: FRONT COVER (Large Print Typography + Scannable QR + Full URL)
+      // PAGE 1: FRONT COVER (Communication-First, Non-Linear, Large Print + QR)
       // -----------------------------------------------------------------------
       if (pageNum === 1) {
         return `
           <div class="a5-page cover-front ${extraClasses}">
             <div class="text-center space-y-2 pt-1">
               <div class="w-16 h-16 mx-auto rounded-2xl bg-white text-blue-700 flex items-center justify-center shadow-md border-2 border-blue-200">
-                ${getHealthcareIconSVG('word-outpatient', 'w-9 h-9')}
+                ${getHealthcareIconSVG('speak-slowly', 'w-9 h-9')}
               </div>
               <div class="inline-block px-3 py-0.5 rounded-full bg-blue-950 border border-blue-300 text-xs font-extrabold uppercase text-white">
-                Outpatient Visit Booklet · Version 2
+                Communication &amp; Accessibility Booklet · V2
               </div>
               <h2 class="text-3xl font-extrabold leading-tight">
                 My Hospital Toolkit
               </h2>
               <p class="text-base text-white font-semibold leading-snug px-2">
-                Simple wayfinding, Talk Cards, checklist, and visit steps
+                Choose the support you need at any time — use pages in any order
               </p>
             </div>
 
-            <!-- Compact 4-Tile Index (11–12 pt Labels) -->
+            <!-- Non-Linear Communication-First Index (11–12 pt Labels) -->
             <div class="bg-white text-slate-900 rounded-2xl p-3.5 shadow-sm space-y-2 border-2 border-blue-200">
               <div class="flex items-center justify-between gap-2">
-                <span class="text-sm font-extrabold text-blue-900 uppercase">Inside This Booklet</span>
-                <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-950 border border-emerald-400">Works Offline</span>
+                <span class="text-sm font-extrabold text-blue-900 uppercase">How Can We Help You?</span>
+                <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-950 border border-emerald-400">Use Any Order</span>
               </div>
               <div class="grid grid-cols-2 gap-2 text-sm font-extrabold text-slate-950">
+                <div class="p-2.5 rounded-xl bg-blue-700 text-white border-2 border-blue-900 flex items-center gap-2">
+                  <span class="flex-shrink-0">${getHealthcareIconSVG('speak-slowly', 'w-5 h-5')}</span>
+                  <span>Help Me Communicate (Pg 4)</span>
+                </div>
                 <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300 flex items-center gap-2">
                   <span class="text-blue-700 flex-shrink-0">${getHealthcareIconSVG('find-room', 'w-5 h-5')}</span>
-                  <span>Where to Go (Pg 2)</span>
-                </div>
-                <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300 flex items-center gap-2">
-                  <span class="text-blue-700 flex-shrink-0">${getHealthcareIconSVG('step-prepare', 'w-5 h-5')}</span>
-                  <span>Visit Steps (Pg 3)</span>
-                </div>
-                <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300 flex items-center gap-2">
-                  <span class="text-blue-700 flex-shrink-0">${getHealthcareIconSVG('speak-slowly', 'w-5 h-5')}</span>
-                  <span>Talk Cards (Pg 4)</span>
+                  <span>Directions (Pg 2)</span>
                 </div>
                 <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300 flex items-center gap-2">
                   <span class="text-blue-700 flex-shrink-0">${getHealthcareIconSVG('step-after', 'w-5 h-5')}</span>
+                  <span>Visit Guide (Pg 3)</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-blue-50 border border-blue-300 flex items-center gap-2">
+                  <span class="text-blue-700 flex-shrink-0">${getHealthcareIconSVG('step-prepare', 'w-5 h-5')}</span>
                   <span>Checklist &amp; Info (Pg 5–6)</span>
                 </div>
               </div>
@@ -2014,7 +2101,7 @@
                   </span>
                   <div>
                     <div class="text-xs font-extrabold uppercase text-blue-800 leading-tight">Wall Signs Key · Colour, Shape &amp; Floor</div>
-                    <h2 class="text-xl font-extrabold text-slate-950 leading-tight">Where to Go</h2>
+                    <h2 class="text-xl font-extrabold text-slate-950 leading-tight">Directions</h2>
                   </div>
                 </div>
                 <span class="text-xs font-extrabold text-slate-700">Page 2</span>
@@ -2060,7 +2147,7 @@
 
             <!-- Page Footer -->
             <div class="pt-1 border-t border-slate-300 flex items-center justify-between text-xs font-bold text-slate-700">
-              <span>My Hospital Toolkit · Where to Go</span>
+              <span>My Hospital Toolkit · Directions</span>
               <span>Page 2 of 8</span>
             </div>
           </div>
@@ -2068,7 +2155,7 @@
       }
 
       // -----------------------------------------------------------------------
-      // PAGE 3: VISIT STEPS (16–18 pt Heading, ~12 pt Body) + DESTINATION BOX
+      // PAGE 3: PREPARE FOR MY VISIT (NON-LINEAR TOPICS) + DESTINATION BOX
       // -----------------------------------------------------------------------
       if (pageNum === 3) {
         return `
@@ -2078,28 +2165,27 @@
               <div class="flex items-center justify-between border-b-2 border-blue-600 pb-1.5">
                 <div class="flex items-center gap-2">
                   <span class="w-8 h-8 rounded-xl bg-blue-700 text-white flex items-center justify-center flex-shrink-0">
-                    ${getHealthcareIconSVG('step-prepare', 'w-5 h-5')}
+                    ${getHealthcareIconSVG('step-after', 'w-5 h-5')}
                   </span>
                   <div>
-                    <div class="text-xs font-extrabold uppercase text-blue-800 leading-tight">Four-Stage Hospital Journey</div>
-                    <h2 class="text-xl font-extrabold text-slate-950 leading-tight">Visit Steps</h2>
+                    <div class="text-xs font-extrabold uppercase text-blue-800 leading-tight">Use Any Topic in Any Order</div>
+                    <h2 class="text-xl font-extrabold text-slate-950 leading-tight">Visit Guide</h2>
                   </div>
                 </div>
                 <span class="text-xs font-extrabold text-slate-700">Page 3</span>
               </div>
 
-              <!-- 4 Clean Stages (12 pt Body Text) -->
+              <!-- 4 Independent Non-Linear Topics (No Step Numbers or Mandatory Sequence) -->
               <div class="grid grid-cols-2 gap-2">
-                ${STEPS.map((st, idx) => `
+                ${STEPS.map(st => `
                   <div class="p-2.5 rounded-xl border-2 border-blue-200 bg-blue-50/50 space-y-1">
                     <div class="flex items-center gap-2">
                       <div class="w-7 h-7 rounded-lg bg-blue-700 text-white flex-shrink-0 flex items-center justify-center">
                         ${getHealthcareIconSVG(st.iconKey, 'w-4 h-4')}
                       </div>
-                      <h3 class="font-extrabold text-base text-slate-950 leading-tight">${idx + 1}. ${stageShortNames[idx]}</h3>
+                      <h3 class="font-extrabold text-sm text-slate-950 leading-tight">${st.title}</h3>
                     </div>
                     <p class="text-sm text-slate-900 font-medium leading-snug">${st.desc}</p>
-                    <div class="text-xs font-extrabold text-blue-900 leading-tight">${st.nextPrompt}</div>
                   </div>
                 `).join('')}
               </div>
@@ -2211,7 +2297,7 @@
                   </span>
                   <div>
                     <div class="text-xs font-extrabold uppercase text-blue-800 leading-tight">Check (✓) or Write N/A If Not Applicable</div>
-                    <h2 class="text-xl font-extrabold text-slate-950 leading-tight">My Hospital Checklist</h2>
+                    <h2 class="text-xl font-extrabold text-slate-950 leading-tight">Checklist</h2>
                   </div>
                 </div>
                 <span class="text-xs font-extrabold text-slate-700">Page 5</span>
@@ -2262,7 +2348,7 @@
 
             <!-- Page Footer -->
             <div class="pt-1 border-t border-slate-300 flex items-center justify-between text-xs font-bold text-slate-700">
-              <span>My Hospital Toolkit · Appointment Checklist (15 Items)</span>
+              <span>My Hospital Toolkit · Checklist (15 Items)</span>
               <span>Page 5 of 8</span>
             </div>
           </div>
@@ -2492,8 +2578,8 @@
     // =========================================================================
     const DESKTOP_SPREADS = [
       { pages: [1], label: 'Page 1 of 8 — Front Cover', short: 'Cover (1)' },
-      { pages: [2, 3], label: 'Pages 2–3 — Where to Go, Wall Signs Key & Visit Steps', short: 'Pages 2–3' },
-      { pages: [4, 5], label: 'Pages 4–5 — Talk Cards & My Hospital Checklist', short: 'Pages 4–5' },
+      { pages: [2, 3], label: 'Pages 2–3 — Directions, Wall Signs Key & Visit Guide', short: 'Pages 2–3' },
+      { pages: [4, 5], label: 'Pages 4–5 — Talk Cards & Checklist', short: 'Pages 4–5' },
       { pages: [6, 7], label: 'Pages 6–7 — Easy Information, Hospital Words & My Questions', short: 'Pages 6–7' },
       { pages: [8], label: 'Page 8 of 8 — Back Cover', short: 'Back (8)' }
     ];
@@ -2606,9 +2692,9 @@
     // =========================================================================
     const IMPOSED_SPREADS = [
       { left: 8, right: 1, title: 'Sheet 1 — Front Side (Left: Page 8 Back Cover | Right: Page 1 Front Cover)' },
-      { left: 2, right: 7, title: 'Sheet 1 — Back Side (Left: Page 2 Where to Go & Wall Signs Key | Right: Page 7 My Questions)' },
-      { left: 6, right: 3, title: 'Sheet 2 — Front Side (Left: Page 6 Easy Info & Hospital Words | Right: Page 3 Visit Steps & Destination Box)' },
-      { left: 4, right: 5, title: 'Sheet 2 — Back Side / Centerfold (Left: Page 4 Talk Cards | Right: Page 5 Appointment Checklist)' }
+      { left: 2, right: 7, title: 'Sheet 1 — Back Side (Left: Page 2 Directions & Wall Signs Key | Right: Page 7 My Questions)' },
+      { left: 6, right: 3, title: 'Sheet 2 — Front Side (Left: Page 6 Easy Info & Hospital Words | Right: Page 3 Visit Guide & Destination Box)' },
+      { left: 4, right: 5, title: 'Sheet 2 — Back Side / Centerfold (Left: Page 4 Talk Cards | Right: Page 5 Checklist)' }
     ];
 
     function renderAllPrintContainers() {
@@ -2742,7 +2828,7 @@
     function toggleAccessibilityMode(cls, btn) {
       if (cls === 'dark-mode' && document.body.classList.contains('high-contrast')) {
         document.body.classList.remove('high-contrast');
-        updateA11yButtonState('btn-a11y-contrast', 'a11y-state-contrast', 'High Contrast Mode', false);
+        updateA11yButtonState('btn-a11y-contrast', 'a11y-state-contrast', 'High Contrast', false);
       } else if (cls === 'high-contrast' && document.body.classList.contains('dark-mode')) {
         document.body.classList.remove('dark-mode');
         updateA11yButtonState('btn-a11y-dark', 'a11y-state-dark', 'Dark Mode', false);
@@ -2751,7 +2837,7 @@
       const metaMap = {
         'large-text': ['btn-a11y-large', 'a11y-state-large', 'Larger Text'],
         'dark-mode': ['btn-a11y-dark', 'a11y-state-dark', 'Dark Mode'],
-        'high-contrast': ['btn-a11y-contrast', 'a11y-state-contrast', 'High Contrast Mode']
+        'high-contrast': ['btn-a11y-contrast', 'a11y-state-contrast', 'High Contrast']
       };
       const meta = metaMap[cls];
       if (meta) {
@@ -2766,7 +2852,7 @@
 
     function updateSpeechButtons(playing) {
       isAudioPlaying = playing;
-      ['btn-stop-reading-info', 'btn-stop-reading-words'].forEach(id => {
+      ['btn-stop-reading-info', 'btn-stop-reading-words', 'btn-stop-reading-a11y'].forEach(id => {
         const el = document.getElementById(id);
         if (!el) return;
         if (playing) {
@@ -2806,86 +2892,77 @@
     }
 
     function showTab(tab) {
-      const normalized = tab === 'cards' ? 'wayfinding' : (tab === 'info' ? 'guide' : tab);
-      ['wayfinding', 'checklist', 'guide'].forEach(t => {
+      const aliasMap = { cards: 'communicate', guide: 'prepare', info: 'communicate' };
+      const normalized = aliasMap[tab] || tab;
+      const allTabs = ['communicate', 'wayfinding', 'prepare', 'checklist', 'accessibility'];
+
+      allTabs.forEach(t => {
         const viewEl = document.getElementById('view-' + t);
         if (viewEl) viewEl.classList.toggle('hidden', t !== normalized);
-        const btn = document.getElementById('tab-' + t);
-        if (!btn) return;
-        const isActive = t === normalized;
-        btn.setAttribute('aria-current', isActive ? 'page' : 'false');
-        btn.className = isActive
-          ? 'min-h-[54px] px-2 py-1.5 rounded-xl border-2 border-blue-700 bg-blue-700 text-white font-extrabold text-xs flex flex-col items-center justify-center gap-1 shadow-sm transition'
-          : 'card min-h-[54px] px-2 py-1.5 rounded-xl border-2 border-slate-300 bg-white text-slate-800 font-extrabold text-xs hover:border-blue-500 flex flex-col items-center justify-center gap-1 transition';
+
+        const hubBtn = document.getElementById('tab-' + t);
+        if (hubBtn) {
+          const isActive = t === normalized;
+          hubBtn.setAttribute('aria-current', isActive ? 'page' : 'false');
+          if (t === 'communicate') {
+            hubBtn.className = isActive
+              ? 'w-full min-h-[54px] px-3.5 py-2.5 rounded-xl border-2 border-blue-700 bg-blue-700 text-white font-extrabold text-sm flex items-center justify-between gap-2.5 shadow-sm transition ring-2 ring-blue-200'
+              : 'card w-full min-h-[54px] px-3.5 py-2.5 rounded-xl border-2 border-blue-400 bg-blue-50 text-blue-950 font-extrabold text-sm hover:border-blue-700 flex items-center justify-between gap-2.5 shadow-sm transition';
+          } else {
+            hubBtn.className = isActive
+              ? 'min-h-[46px] px-2.5 py-2 rounded-xl border-2 border-blue-700 bg-blue-700 text-white font-extrabold text-xs flex items-center gap-2 text-left shadow-sm transition ring-2 ring-blue-200'
+              : 'card min-h-[46px] px-2.5 py-2 rounded-xl border-2 border-slate-300 bg-white text-slate-900 font-extrabold text-xs hover:border-blue-500 flex items-center gap-2 text-left transition';
+          }
+        }
+
+        const bnavBtn = document.getElementById('bnav-' + t);
+        if (bnavBtn) {
+          const isActive = t === normalized;
+          bnavBtn.setAttribute('aria-current', isActive ? 'page' : 'false');
+          bnavBtn.className = isActive
+            ? 'min-h-[52px] px-1.5 py-1 rounded-xl border-2 border-blue-700 bg-blue-700 text-white font-extrabold text-xs flex flex-col items-center justify-center gap-0.5 shadow-sm transition'
+            : 'card min-h-[52px] px-1.5 py-1 rounded-xl border-2 border-slate-300 bg-white text-slate-800 font-extrabold text-xs hover:border-blue-500 flex flex-col items-center justify-center gap-0.5 transition';
+        }
       });
     }
 
-    function setBlendedFilter(mode) {
-      const talkPanel = document.getElementById('blended-talk-panel');
-      const goPanel = document.getElementById('blended-go-panel');
-      if (talkPanel) talkPanel.classList.toggle('hidden', mode === 'go');
-      if (goPanel) goPanel.classList.toggle('hidden', mode === 'talk');
-    }
-
-    let stepIdx = 0;
-
-    function renderStep() {
-      const s = STEPS[stepIdx];
-      document.getElementById('step-count').textContent = `Step ${stepIdx + 1} of ${STEPS.length}`;
-      document.getElementById('step-icon').innerHTML = getHealthcareIconSVG(s.iconKey, 'w-8 h-8');
-      document.getElementById('step-title').textContent = s.title;
-      document.getElementById('step-desc').textContent = s.desc;
-      document.getElementById('step-next-text').textContent = s.nextPrompt || '';
-      document.getElementById('btn-prev').disabled = stepIdx === 0;
-      document.getElementById('btn-next').textContent = stepIdx === STEPS.length - 1 ? 'Restart ↺' : 'Next ➔';
-
-      document.getElementById('step-items').innerHTML = (s.items || []).map(item => `
-        <li class="card flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 bg-slate-50">
-          <span class="w-5 h-5 rounded-full bg-blue-700 text-white font-extrabold text-xs flex items-center justify-center flex-shrink-0" aria-hidden="true">✓</span>
-          <span class="font-bold text-xs sm:text-sm">${item}</span>
-        </li>
+    function renderPrepareTopics() {
+      const container = document.getElementById('prepare-topics-list');
+      if (!container) return;
+      container.innerHTML = STEPS.map((topic, idx) => `
+        <article class="card p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/70 space-y-2.5">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 text-blue-700 flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                ${getHealthcareIconSVG(topic.iconKey, 'w-5 h-5')}
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 subtext leading-snug">${topic.title}</h3>
+                <p class="text-xs text-slate-600 subtext leading-snug">${topic.desc}</p>
+              </div>
+            </div>
+            <button type="button" onclick="speakPrepareTopic(${idx})" aria-label="Read Aloud ${topic.title}" class="min-h-[38px] px-2.5 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1 flex-shrink-0 transition">
+              <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+              <span>Read Aloud</span>
+            </button>
+          </div>
+          <ul class="space-y-1.5">
+            ${(topic.items || []).map(it => `
+              <li class="flex items-start gap-2 text-xs text-slate-800 subtext font-semibold leading-snug">
+                <span class="w-4 h-4 rounded-full bg-blue-700 text-white font-extrabold text-xs flex items-center justify-center flex-shrink-0 mt-0.5" aria-hidden="true">✓</span>
+                <span>${it}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </article>
       `).join('');
-
-      const stageShortNames = ['Prepare', 'Find', 'Check', 'Review'];
-      document.getElementById('digital-step-dots').innerHTML = STEPS.map((item, idx) => {
-        const isCurrent = idx === stepIdx;
-        const isPast = idx < stepIdx;
-        const shortName = stageShortNames[idx] || item.title.split(' ')[0];
-        return `
-          <button
-            type="button"
-            onclick="goToDigitalStep(${idx})"
-            aria-label="Step ${idx + 1}: ${item.title}${isCurrent ? ' (Current Stage)' : ''}"
-            aria-current="${isCurrent ? 'step' : 'false'}"
-            class="min-h-[42px] px-2.5 py-1.5 rounded-xl border-2 font-extrabold text-xs flex items-center justify-center gap-1.5 transition ${
-              isCurrent
-                ? 'bg-blue-700 border-blue-900 text-white ring-2 ring-blue-300 shadow-sm'
-                : isPast
-                ? 'bg-emerald-700 border-emerald-800 text-white'
-                : 'bg-slate-100 border-slate-300 text-slate-800 hover:bg-slate-200'
-            }"
-          >
-            <span>${idx + 1}. ${shortName}</span>
-            ${isPast ? '<span aria-hidden="true">✓</span>' : ''}
-          </button>
-        `;
-      }).join('');
     }
 
-    function goToDigitalStep(idx) {
-      stepIdx = idx;
-      renderStep();
-    }
-
-    function changeStep(dir) {
-      stepIdx = (stepIdx + dir + STEPS.length) % STEPS.length;
-      renderStep();
-    }
-
-    function speakStep() {
-      const s = STEPS[stepIdx];
-      const details = (s.items || []).join(' ');
-      speak(`Step ${stepIdx + 1}: ${s.title}. ${details} ${s.nextPrompt || ''}`);
+    function speakPrepareTopic(idx) {
+      const topic = STEPS[idx];
+      if (!topic) return;
+      const details = (topic.items || []).join(' ');
+      speak(`${topic.title}. ${topic.desc} ${details}`);
     }
 
     // Unified Blended Communication & Wayfinding State (Starts clean on Talk Card 0!)
@@ -3053,6 +3130,40 @@
       renderWayfinding();
       renderCards();
       const z = WAYFINDING_ZONES[idx];
+      const selCard = document.getElementById('wayfinding-selected-card');
+      if (selCard && z) {
+        selCard.classList.remove('hidden');
+        selCard.innerHTML = `
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-14 min-h-[46px] px-1 py-1 rounded-xl border-2 flex flex-col items-center justify-center flex-shrink-0 font-extrabold text-center ${z.badgeCls}">
+                <span class="text-sm leading-none" aria-hidden="true">${z.shapeSymbol}</span>
+                <span class="text-xs leading-none mt-1 whitespace-nowrap">${z.colorName}</span>
+              </div>
+              <div class="min-w-0">
+                <div class="font-extrabold text-sm sm:text-base text-slate-900 subtext leading-tight">${z.name}</div>
+                <div class="text-xs font-bold text-blue-900 subtext">${z.floor} · ${z.landmark}</div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5 text-xs font-extrabold">
+            ${z.steps.map((st, i) => `
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-blue-300 text-slate-900">
+                ${st.dir}: ${st.text}
+              </span>
+              ${i < z.steps.length - 1 ? '<span class="text-blue-800 subtext" aria-hidden="true">➔</span>' : ''}
+            `).join('')}
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <button type="button" onclick="speakActiveWayfinding()" aria-label="Read Aloud directions to ${z.name}" class="min-h-[40px] px-3 py-1.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs flex items-center justify-center gap-1.5">
+              <span>Read Aloud</span>
+            </button>
+            <button type="button" onclick="showTab('communicate')" class="card min-h-[40px] px-3 py-1.5 rounded-xl border-2 border-blue-400 bg-white text-blue-900 font-bold text-xs flex items-center justify-center gap-1.5">
+              <span>Show to Staff</span>
+            </button>
+          </div>
+        `;
+      }
       speak(`Help me find ${z.name}, ${z.zoneBadge}, ${z.floor}.`);
     }
 
@@ -3407,7 +3518,7 @@
           id: 'zone-' + z.id,
           title: z.name,
           desc: `${z.zoneBadge} · ${z.floor} · ${z.landmark}`,
-          category: 'Where to Go',
+          category: 'Directions',
           iconKey: z.id === 'emergency' ? 'in-pain' : 'find-room',
           keywords: `${z.name} ${z.zoneBadge} ${z.floor} ${z.landmark} ${z.steps.map(s => s.text).join(' ')} ${zoneSynonyms[z.id] || ''}`,
           actionType: 'zone',
@@ -3452,7 +3563,7 @@
           id: 'check-' + cat.id,
           title: cat.title,
           desc: `${cat.subtitle}. Includes: ${cat.items.slice(0, 2).map(it => it.text).join(', ')}.`,
-          category: 'Appointment Checklist',
+          category: 'Checklist',
           iconKey: 'step-prepare',
           keywords: `${cat.title} ${cat.subtitle} ${itemTexts} ${catSynonyms[cat.id] || ''}`,
           actionType: 'checklist',
@@ -3460,16 +3571,16 @@
         });
       });
 
-      // 4. Visit Steps (STEPS)
+      // 4. Visit Guide Topics (Non-Linear)
       STEPS.forEach((st, idx) => {
         items.push({
-          id: 'step-' + idx,
-          title: `Step ${idx + 1}: ${st.title}`,
-          desc: `${st.desc} (${st.phase})`,
-          category: 'Visit Steps',
+          id: 'prepare-' + idx,
+          title: st.title,
+          desc: st.desc,
+          category: 'Visit Guide',
           iconKey: st.iconKey,
-          keywords: `${st.title} ${st.phase} ${st.desc} ${(st.items || []).join(' ')} ${st.nextPrompt || ''} appointment visit preparation directions check in`,
-          actionType: 'step',
+          keywords: `${st.title} ${st.desc} ${(st.items || []).join(' ')} visit guide appointment visit preparation directions check in`,
+          actionType: 'prepare',
           actionIndex: idx
         });
       });
@@ -3504,9 +3615,9 @@
       items.push(
         {
           id: 'a11y-large-text',
-          title: 'Larger Text (Text+)',
+          title: 'Larger Text',
           desc: 'Increase text size across the digital toolkit for easier reading.',
-          category: 'Accessibility',
+          category: 'Accessibility Support',
           iconKey: 'info-simple',
           keywords: 'accessibility larger text bigger font zoom vision low vision text+',
           actionType: 'a11y',
@@ -3516,7 +3627,7 @@
           id: 'a11y-dark-mode',
           title: 'Dark Mode',
           desc: 'Switch to a low-glare dark background for visual comfort.',
-          category: 'Accessibility',
+          category: 'Accessibility Support',
           iconKey: 'info-access',
           keywords: 'accessibility dark mode night theme low glare vision',
           actionType: 'a11y',
@@ -3524,9 +3635,9 @@
         },
         {
           id: 'a11y-high-contrast',
-          title: 'High Contrast Mode',
+          title: 'High Contrast',
           desc: 'Increase colour contrast with black backgrounds and bright yellow/white text.',
-          category: 'Accessibility',
+          category: 'Accessibility Support',
           iconKey: 'info-access',
           keywords: 'accessibility high contrast vision wcag black yellow white',
           actionType: 'a11y',
@@ -3535,8 +3646,8 @@
         {
           id: 'a11y-read-aloud',
           title: 'Read-Aloud Audio Support',
-          desc: 'Listen to Talk Cards, Visit Steps, and Hospital Words spoken aloud.',
-          category: 'Accessibility',
+          desc: 'Listen to Talk Cards, Directions, Visit Guide topics, and Hospital Words spoken aloud.',
+          category: 'Accessibility Support',
           iconKey: 'info-access',
           keywords: 'accessibility read aloud audio speech voice speak listen screen reader',
           actionType: 'readaloud',
@@ -3546,7 +3657,7 @@
           id: 'a11y-booklet',
           title: 'Printable 8-Page A5 Booklet & PDF',
           desc: 'Preview, print, or download the offline A5 patient booklet.',
-          category: 'Accessibility',
+          category: 'Accessibility Support',
           iconKey: 'word-discharge',
           keywords: 'booklet print pdf download offline paper a5 a4 accessibility',
           actionType: 'booklet',
@@ -3556,7 +3667,7 @@
           id: 'a11y-language',
           title: 'Language Support & Free Medical Interpreter',
           desc: 'English (Plain Language). Ask Main Reception for a free hospital interpreter.',
-          category: 'Accessibility',
+          category: 'Accessibility Support',
           iconKey: 'info-simple',
           keywords: 'language interpreter translate translation english french spanish chinese arabic accessibility',
           actionType: 'info',
@@ -3749,13 +3860,13 @@
         showTab('wayfinding');
         filterWayfindingFloor('all');
         selectWayfindingZone(item.actionIndex);
-        const banner = document.getElementById('selected-banner');
-        if (banner && typeof banner.scrollIntoView === 'function') {
-          banner.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const card = document.getElementById('wayfinding-selected-card');
+        if (card && typeof card.scrollIntoView === 'function') {
+          card.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
       } else if (item.actionType === 'card') {
         switchMainView('digital');
-        showTab('wayfinding');
+        showTab('communicate');
         selectCard(item.actionIndex);
         const banner = document.getElementById('selected-banner');
         if (banner && typeof banner.scrollIntoView === 'function') {
@@ -3772,23 +3883,24 @@
         if (el && typeof el.scrollIntoView === 'function') {
           el.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-      } else if (item.actionType === 'step') {
+      } else if (item.actionType === 'prepare') {
         switchMainView('digital');
-        showTab('guide');
-        goToDigitalStep(item.actionIndex);
-        const el = document.getElementById('view-guide');
+        showTab('prepare');
+        const el = document.getElementById('view-prepare');
         if (el && typeof el.scrollIntoView === 'function') {
           el.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
       } else if (item.actionType === 'info') {
         switchMainView('digital');
-        showTab('guide');
-        const el = document.getElementById('view-info');
+        showTab(item.id && item.id.startsWith('word-') ? 'prepare' : (item.id === 'a11y-language' ? 'accessibility' : 'communicate'));
+        const targetId = item.id && item.id.startsWith('word-') ? 'view-info' : (item.id === 'a11y-language' ? 'language-support-note' : 'view-comm-tips');
+        const el = document.getElementById(targetId);
         if (el && typeof el.scrollIntoView === 'function') {
           el.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
       } else if (item.actionType === 'a11y') {
         switchMainView('digital');
+        showTab('accessibility');
         const targetBtn = document.getElementById(item.actionTarget);
         if (targetBtn && typeof targetBtn.focus === 'function') {
           targetBtn.focus();
@@ -3798,7 +3910,7 @@
         }
       } else if (item.actionType === 'readaloud') {
         switchMainView('digital');
-        showTab('wayfinding');
+        showTab('communicate');
         const banner = document.getElementById('selected-banner');
         if (banner && typeof banner.scrollIntoView === 'function') {
           banner.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -3808,13 +3920,13 @@
       }
     }
 
-    // Initialize everything on load (Default Primary Tab: Wayfinding "Find My Way")
-    renderStep();
+    // Initialize everything on load (Default Primary Category: Help Me Communicate)
+    renderPrepareTopics();
     renderWayfinding();
     renderCards();
     renderChecklist();
     renderEasyInfo();
-    showTab('wayfinding');
+    showTab('communicate');
     renderInteractiveFlipbook();
     renderAllPrintContainers();
   </script>
