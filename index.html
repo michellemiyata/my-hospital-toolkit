@@ -523,7 +523,7 @@
       <div id="imposition-explainer" class="hidden p-3.5 rounded-xl bg-blue-50 border border-blue-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-700">
         <div>
           <strong class="text-blue-900">How to Print, Fold &amp; Staple on A4 Paper:</strong>
-          Print the 4 A4 landscape faces below <strong>double-sided (flip on short edge)</strong> on 2 sheets of A4 paper. Stack Sheet 2 inside Sheet 1, fold in half down the center dashed line to <code>148 × 210 mm</code> (A5), and staple twice along the spine.
+          Print the 4 A4 landscape faces below <strong>double-sided (flip on short edge)</strong> on 2 sheets of A4 paper. Stack Sheet 2 inside Sheet 1, fold in half down the center dashed line to <strong>148 × 210 mm</strong> (A5), and staple twice along the spine.
         </div>
         <div class="flex items-center gap-2 font-mono font-bold text-xs text-blue-800">
           <span class="px-2 py-1 rounded bg-white border border-blue-200">Sheet 1 Front: [Pg 8 | Pg 1]</span>
@@ -571,19 +571,28 @@
           </button>
         </div>
 
-        <!-- Mobile Thumb-Friendly Accessibility Controls -->
+        <!-- Mobile Thumb-Friendly Accessibility Controls with Clear On/Off Indicators -->
         <div class="grid grid-cols-3 gap-1.5" role="group" aria-label="Accessibility Controls">
-          <button type="button" onclick="toggleAccessibilityMode('large-text', this)" id="btn-a11y-large" aria-pressed="false" aria-label="Toggle Larger Text" class="card min-h-[42px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex items-center justify-center gap-1.5">
-            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
-            <span>Text+</span>
+          <button type="button" onclick="toggleAccessibilityMode('large-text', this)" id="btn-a11y-large" aria-pressed="false" aria-label="Larger Text, currently Off" class="card min-h-[44px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-0.5 transition">
+            <span class="flex items-center gap-1">
+              <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+              <span>Text+</span>
+            </span>
+            <span id="a11y-state-large" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
           </button>
-          <button type="button" onclick="toggleAccessibilityMode('dark-mode', this)" id="btn-a11y-dark" aria-pressed="false" aria-label="Toggle Dark Mode" class="card min-h-[42px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex items-center justify-center gap-1.5">
-            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-            <span>Dark</span>
+          <button type="button" onclick="toggleAccessibilityMode('dark-mode', this)" id="btn-a11y-dark" aria-pressed="false" aria-label="Dark Mode, currently Off" class="card min-h-[44px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-0.5 transition">
+            <span class="flex items-center gap-1">
+              <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              <span>Dark</span>
+            </span>
+            <span id="a11y-state-dark" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
           </button>
-          <button type="button" onclick="toggleAccessibilityMode('high-contrast', this)" id="btn-a11y-contrast" aria-pressed="false" aria-label="Toggle High Contrast Mode" class="card min-h-[42px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex items-center justify-center gap-1.5">
-            <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg>
-            <span>Contrast</span>
+          <button type="button" onclick="toggleAccessibilityMode('high-contrast', this)" id="btn-a11y-contrast" aria-pressed="false" aria-label="High Contrast Mode, currently Off" class="card min-h-[44px] px-2 py-1.5 rounded-xl border-2 border-slate-300 font-bold text-xs hover:bg-slate-100 flex flex-col items-center justify-center gap-0.5 transition">
+            <span class="flex items-center gap-1">
+              <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg>
+              <span>Contrast</span>
+            </span>
+            <span id="a11y-state-contrast" class="text-xs font-extrabold uppercase text-slate-600 subtext leading-none">Off</span>
           </button>
         </div>
 
@@ -667,9 +676,9 @@
                 <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
                 <span id="btn-large-card-label">Enlarge</span>
               </button>
-              <button type="button" onclick="speakCurrentCard()" class="min-h-[44px] px-3.5 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm flex items-center justify-center gap-1.5">
+              <button type="button" onclick="speakCurrentCard()" aria-label="Read Aloud current message" class="min-h-[44px] px-3.5 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5">
                 <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                <span>Speak</span>
+                <span>Read Aloud</span>
               </button>
             </div>
 
@@ -857,9 +866,9 @@
               <button type="button" onclick="changeStep(-1)" id="btn-prev" class="card min-h-[42px] px-4 py-2 rounded-xl border-2 border-slate-300 font-bold text-sm disabled:opacity-40">
                 ⬅ Back
               </button>
-              <button type="button" onclick="speakStep()" class="min-h-[42px] px-4 py-2 rounded-xl bg-amber-100 text-amber-950 border-2 border-amber-300 font-bold text-sm flex items-center gap-1.5">
+              <button type="button" onclick="speakStep()" aria-label="Read Aloud this visit stage" class="min-h-[44px] px-4 py-2 rounded-xl bg-amber-100 text-amber-950 border-2 border-amber-300 font-bold text-xs sm:text-sm flex items-center gap-1.5">
                 <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                <span>Listen</span>
+                <span>Read Aloud</span>
               </button>
               <button type="button" onclick="changeStep(1)" id="btn-next" class="min-h-[42px] px-5 py-2 rounded-xl bg-blue-700 text-white font-bold text-sm">
                 Next ➔
@@ -879,13 +888,24 @@
                   <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
                   <span>Stop Reading</span>
                 </button>
-                <button type="button" onclick="speakEasyInfo()" class="min-h-[38px] px-3.5 py-1.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs flex items-center gap-1.5 transition">
+                <button type="button" onclick="speakEasyInfo()" aria-label="Read All Aloud easy information and hospital words" class="min-h-[38px] px-3.5 py-1.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs flex items-center gap-1.5 transition">
                   <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                  <span>Read All</span>
+                  <span>Read All Aloud</span>
                 </button>
               </div>
             </div>
             <div class="space-y-2.5" id="digital-info-list"></div>
+
+            <!-- Language Support & Interpreter Note (No Inaccurate Auto-Translation) -->
+            <div id="language-support-note" class="hc-callout p-3 rounded-xl bg-blue-50 border border-blue-200 flex items-start gap-2.5 text-xs text-blue-950 subtext">
+              <svg class="w-4 h-4 text-blue-700 flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+              <div class="space-y-0.5">
+                <div class="font-extrabold">Language: English (Plain Language)</div>
+                <p class="leading-snug">Need another language? Ask Main Reception for a free hospital medical interpreter. Automated translation is not used here to avoid inaccurate medical terms.</p>
+              </div>
+            </div>
 
             <div class="pt-3 border-t border-slate-200 space-y-2.5">
               <div class="flex flex-wrap items-center justify-between gap-2">
@@ -895,9 +915,9 @@
                     <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
                     <span>Stop Reading</span>
                   </button>
-                  <button type="button" onclick="speakHospitalWords()" class="min-h-[36px] px-3 py-1 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 transition">
+                  <button type="button" onclick="speakHospitalWords()" aria-label="Read All Aloud hospital words" class="min-h-[36px] px-3 py-1 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 transition">
                     <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                    <span>Read Words</span>
+                    <span>Read All Aloud</span>
                   </button>
                 </div>
               </div>
@@ -1266,11 +1286,7 @@
         </button>
         <span aria-hidden="true">·</span>
         <button type="button" onclick="switchMainView('findings')" class="font-bold text-indigo-800 hover:underline">
-          Usability Findings (P1–P4)
-        </button>
-        <span aria-hidden="true">·</span>
-        <button type="button" onclick="switchMainView('print-sheets')" id="nav-btn-print-sheets" class="font-semibold text-slate-600 hover:text-slate-900 hover:underline">
-          Developer &amp; Print Configuration
+          Usability Findings (P1–P5)
         </button>
       </div>
     </div>
@@ -1964,7 +1980,7 @@
                   <div class="text-xs font-extrabold uppercase text-blue-800">Digital Version</div>
                   <div class="text-base font-extrabold text-slate-950 leading-tight">Scan for Audio &amp; Accessibility</div>
                   <p class="text-sm text-slate-800 leading-snug">
-                    Interactive checklists, read-aloud, larger text, dark mode, and high contrast.
+                    Quick search, interactive checklists, read-aloud, larger text, dark mode, and high contrast.
                   </p>
                 </div>
               </div>
@@ -2449,7 +2465,7 @@
                 </div>
 
                 <p class="text-xs sm:text-sm text-slate-800 leading-snug px-2">
-                  Digital toolkit includes interactive checklists, read-aloud, larger text, dark mode, and high contrast.
+                  Digital toolkit includes quick search, interactive checklists, read-aloud, larger text, dark mode, and high contrast.
                 </p>
 
                 <div>
@@ -2704,27 +2720,42 @@
       updateQRConfiguration();
     }
 
+    function updateA11yButtonState(btnId, stateId, labelName, isActive) {
+      const btn = document.getElementById(btnId);
+      const stateEl = document.getElementById(stateId);
+      if (btn) {
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        btn.setAttribute('aria-label', `${labelName}, currently ${isActive ? 'On' : 'Off'}`);
+        btn.classList.toggle('ring-2', isActive);
+        btn.classList.toggle('ring-blue-500', isActive);
+        btn.classList.toggle('border-blue-700', isActive);
+        btn.classList.toggle('bg-blue-50', isActive);
+      }
+      if (stateEl) {
+        stateEl.textContent = isActive ? 'On' : 'Off';
+        stateEl.className = isActive
+          ? 'text-xs font-extrabold uppercase text-blue-800 subtext leading-none'
+          : 'text-xs font-extrabold uppercase text-slate-600 subtext leading-none';
+      }
+    }
+
     function toggleAccessibilityMode(cls, btn) {
       if (cls === 'dark-mode' && document.body.classList.contains('high-contrast')) {
         document.body.classList.remove('high-contrast');
-        const hcBtn = document.getElementById('btn-a11y-contrast');
-        if (hcBtn) {
-          hcBtn.setAttribute('aria-pressed', 'false');
-          hcBtn.classList.remove('ring-2', 'ring-blue-500');
-        }
+        updateA11yButtonState('btn-a11y-contrast', 'a11y-state-contrast', 'High Contrast Mode', false);
       } else if (cls === 'high-contrast' && document.body.classList.contains('dark-mode')) {
         document.body.classList.remove('dark-mode');
-        const dmBtn = document.getElementById('btn-a11y-dark');
-        if (dmBtn) {
-          dmBtn.setAttribute('aria-pressed', 'false');
-          dmBtn.classList.remove('ring-2', 'ring-blue-500');
-        }
+        updateA11yButtonState('btn-a11y-dark', 'a11y-state-dark', 'Dark Mode', false);
       }
       const active = document.body.classList.toggle(cls);
-      if (btn) {
-        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-        btn.classList.toggle('ring-2', active);
-        btn.classList.toggle('ring-blue-500', active);
+      const metaMap = {
+        'large-text': ['btn-a11y-large', 'a11y-state-large', 'Larger Text'],
+        'dark-mode': ['btn-a11y-dark', 'a11y-state-dark', 'Dark Mode'],
+        'high-contrast': ['btn-a11y-contrast', 'a11y-state-contrast', 'High Contrast Mode']
+      };
+      const meta = metaMap[cls];
+      if (meta) {
+        updateA11yButtonState(meta[0], meta[1], meta[2], active);
       }
     }
 
@@ -3294,9 +3325,9 @@
               <p class="text-slate-700 subtext text-xs sm:text-sm leading-snug mt-0.5">${item.desc}</p>
             </div>
           </div>
-          <button type="button" onclick="speakEasyInfoItem(${idx})" aria-label="Listen to ${item.title}" class="min-h-[38px] px-3 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 flex-shrink-0 transition">
+          <button type="button" onclick="speakEasyInfoItem(${idx})" aria-label="Read Aloud ${item.title}" class="min-h-[38px] px-3 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 flex-shrink-0 transition">
             <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-            <span>Listen</span>
+            <span>Read Aloud</span>
           </button>
         </div>
       `).join('');
@@ -3315,9 +3346,9 @@
               </div>
             </div>
             <div class="flex justify-end">
-              <button type="button" onclick="speakHospitalWordItem(${idx})" aria-label="Listen to definition of ${w.term}" class="min-h-[38px] px-3 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 transition">
+              <button type="button" onclick="speakHospitalWordItem(${idx})" aria-label="Read Aloud definition of ${w.term}" class="min-h-[38px] px-3 py-1.5 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-800 font-bold text-xs flex items-center gap-1.5 transition">
                 <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                <span>Listen</span>
+                <span>Read Aloud</span>
               </button>
             </div>
           </div>
@@ -3519,6 +3550,16 @@
           iconKey: 'word-discharge',
           keywords: 'booklet print pdf download offline paper a5 a4 accessibility',
           actionType: 'booklet',
+          actionIndex: 0
+        },
+        {
+          id: 'a11y-language',
+          title: 'Language Support & Free Medical Interpreter',
+          desc: 'English (Plain Language). Ask Main Reception for a free hospital interpreter.',
+          category: 'Accessibility',
+          iconKey: 'info-simple',
+          keywords: 'language interpreter translate translation english french spanish chinese arabic accessibility',
+          actionType: 'info',
           actionIndex: 0
         }
       );

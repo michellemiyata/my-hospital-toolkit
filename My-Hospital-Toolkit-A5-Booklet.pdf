@@ -36,7 +36,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 420.94 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
 endobj
 13 0 obj
-<< /Length 17568 >>
+<< /Length 17582 >>
 stream
 0.110 0.300 0.840 rg
 0.00 0.00 420.94 595.28 re f
@@ -563,11 +563,11 @@ BT /F2 10.0 Tf 174.00 210.00 Td (DIGITAL VERSION) Tj ET
 0.060 0.090 0.160 rg
 BT /F2 12.5 Tf 174.00 189.00 Td (Scan for Audio & Accessibility) Tj ET
 0.150 0.200 0.280 rg
-BT /F1 11.0 Tf 174.00 165.00 Td (Interactive checklists, read-aloud,) Tj ET
+BT /F1 11.0 Tf 174.00 165.00 Td (Quick search, interactive checklists,) Tj ET
 0.150 0.200 0.280 rg
-BT /F1 11.0 Tf 174.00 148.00 Td (larger text, dark mode, and) Tj ET
+BT /F1 11.0 Tf 174.00 148.00 Td (read-aloud, larger text, dark mode,) Tj ET
 0.150 0.200 0.280 rg
-BT /F1 11.0 Tf 174.00 131.00 Td (high contrast.) Tj ET
+BT /F1 11.0 Tf 174.00 131.00 Td (and high contrast.) Tj ET
 0.930 0.960 1.000 rg
 0.720 0.820 0.980 RG
 1.00 w
@@ -1618,7 +1618,7 @@ BT /F2 8.5 Tf 345.00 22.00 Td (Page 7 of 8) Tj ET
 endstream
 endobj
 20 0 obj
-<< /Length 16979 >>
+<< /Length 16972 >>
 stream
 1.000 1.000 1.000 rg
 0.00 0.00 420.94 595.28 re f
@@ -2132,7 +2132,7 @@ BT /F2 11.0 Tf 90.47 241.00 Td (SCAN TO OPEN THE PUBLISHED WEBSITE) Tj ET
 248.33 131.09 3.11 3.11 re f
 251.36 131.09 3.11 3.11 re f
 0.150 0.200 0.280 rg
-BT /F1 10.5 Tf 15.80 98.00 Td (Includes interactive checklists, read-aloud, larger text, dark mode & contrast:) Tj ET
+BT /F1 10.2 Tf 36.56 98.00 Td (Quick search, checklists, read-aloud, larger text, dark mode & contrast:) Tj ET
 0.930 0.960 1.000 rg
 0.720 0.820 0.980 RG
 1.00 w
@@ -2164,15 +2164,15 @@ xref
 0000001218 00000 n 
 0000001362 00000 n 
 0000001506 00000 n 
-0000019127 00000 n 
-0000030628 00000 n 
-0000039255 00000 n 
-0000051346 00000 n 
-0000061990 00000 n 
-0000071256 00000 n 
-0000074983 00000 n 
+0000019141 00000 n 
+0000030642 00000 n 
+0000039269 00000 n 
+0000051360 00000 n 
+0000062004 00000 n 
+0000071270 00000 n 
+0000074997 00000 n 
 trailer
 << /Size 21 /Root 1 0 R >>
 startxref
-92015
+92022
 %%EOF
